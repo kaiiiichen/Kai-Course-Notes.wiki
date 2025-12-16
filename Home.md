@@ -4,6 +4,6 @@ You can be directed to resources using index by ...
 
 * [Terms](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Index-by-terms...)
 
-* [Subject]()
+* [Subject](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Index-by-subject...)
 
 * [Course Type]()
