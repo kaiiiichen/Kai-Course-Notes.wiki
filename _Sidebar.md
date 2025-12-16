@@ -1,6 +1,6 @@
 ### [Home](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki)
 
-Index by...
+**Index by...**
 
 * [Term](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Index-by-terms...)
 
