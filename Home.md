@@ -1,4 +1,4 @@
-### Welcome to the SUSTech-Kai-Notes wiki!
+# Welcome to the SUSTech-Kai-Notes wiki!
 
 ## About
 
