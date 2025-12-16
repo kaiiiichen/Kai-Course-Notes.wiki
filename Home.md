@@ -6,7 +6,7 @@ Launched in 2025, [SUSTech-Kai-Notes](https://github.com/kaiiiichen/SUSTech-Kai-
 
 It mainly includes the course resources I ever used or collected during my study at [SUSTech](https://www.sustech.edu.cn) and also includes few courses I took at other universities, which are mostly for general study credits but worth giving it a try.
 
-## Resources Link
+## Resource Link
 
 You can be directed to resources using index by ...
 
