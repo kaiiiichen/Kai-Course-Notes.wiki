@@ -1,7 +1,5 @@
-### [Home](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki)
+# [Home](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki)
 
-**Index by...**
+## [Index by Term](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Index-by-terms...)
 
-* [Term](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Index-by-terms...)
-
-* [Subject](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Index-by-subject...)
+## [Index by Subject](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Index-by-subject...)
