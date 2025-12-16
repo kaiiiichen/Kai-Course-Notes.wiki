@@ -10,9 +10,9 @@ It mainly includes the course resources I ever used or collected during my study
 
 You can be directed to resources using index by ...
 
-### [Subject](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Index-by-subject...)
+### [Subject](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Indexed-by-subject...)
 
-### [Term](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Index-by-terms...)
+### [Term](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Indexed-by-terms...)
 
 ## Lisence
 
