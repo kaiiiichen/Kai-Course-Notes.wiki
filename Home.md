@@ -34,6 +34,6 @@ The licensor cannot revoke these freedoms as long as you follow the license term
 
 * **No additional restrictions** — You may not apply legal terms or [technological measures](https://creativecommons.org/licenses/by-nc-sa/4.0/#ref-technological-measures) that legally restrict others from doing anything the license permits.
 
-For more details, go to the [creative commons website](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+For more details, go to the [creative commons website](https://creativecommons.org/licenses/by-nc-sa/4.0/) or check the license legal code [here](https://github.com/kaiiiichen/SUSTech-Kai-Notes/blob/main/LICENSE).
 
 Last but not least, I want to remind that some resources remain their rights reserved by the lecturers. Once the lecturer banned me from presenting some of their resources, downloads of these resources, including downloads before, would be no longer legal.
