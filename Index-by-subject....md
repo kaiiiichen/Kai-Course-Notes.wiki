@@ -48,4 +48,4 @@
 
 * [SZU 2024004 Economics of Social Issues](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/SZU%202024004%20Economics%20of%20Social%20Issues)
 
-_Remark_: Others still under construction...
+_Remark: Others still under construction..._
