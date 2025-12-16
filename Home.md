@@ -1,0 +1,3 @@
+Welcome to the SUSTech-Kai-Notes wiki!
+
+You can be directed to resources using index by ...
