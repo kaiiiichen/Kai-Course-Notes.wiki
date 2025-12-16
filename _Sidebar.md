@@ -1,4 +1,4 @@
-## [Home](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki)
+### [Home](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki)
 
 **Index by...**
 
