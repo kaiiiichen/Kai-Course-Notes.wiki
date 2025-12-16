@@ -1,12 +1,12 @@
 ## Fall 2023
 
-Still under construction...
+_Remark: Still under construction..._
 
 ## Spring 2024
 
 * [CS108 Introduction to Mathematical Logic (H)](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/CS108%20Introduction%20to%20Mathematical%20Logic%20(H))
 
-Others still under construction...
+_Remark: Others still under construction..._
 
 ## Fall 2024
 
@@ -20,7 +20,7 @@ Others still under construction...
 
 * [STA203 Foudation of Probability Theory](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/STA203%20Foudation%20of%20Probability%20Theory)
 
-Others still under construction...
+_Remark: Others still under construction..._
 
 ## Spring 2025
 
@@ -55,3 +55,5 @@ Others still under construction...
 * [MAT7092 Stochastic Processes](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MAT7092%20Stochastic%20Processes)
 
 * [YMSC Introduction to Data Assimilation](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/YMSC%20Introduction%20to%20Data%20Assimilation)
+
+_Remark: Still under construction..._
