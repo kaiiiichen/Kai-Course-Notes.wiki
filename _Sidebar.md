@@ -4,8 +4,8 @@
 
 ## Resources Link
 
-### [Index by Subject](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Index-by-subject...)
+### [Indexed by Subject](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Indexed-by-subject...)
 
-### [Index by Term](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Index-by-terms...)
+### [Indexed by Term](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Indexed-by-terms...)
 
 ## [License](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki#lisence)
