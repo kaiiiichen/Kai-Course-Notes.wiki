@@ -2,7 +2,7 @@
 
 ## [About](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki#about)
 
-## Resources Link
+## [Resource Link](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki#resource-link)
 
 ### [Indexed by Subject](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Indexed-by-subject...)
 
