@@ -1,6 +1,6 @@
 ## Fall 2023
 
-_Remark: Still under construction..._
+_Still under construction..._
 
 ## Spring 2024
 
