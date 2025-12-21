@@ -6,6 +6,6 @@
 
 ### [Indexed by Subject](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Indexed-by-subject...)
 
-### [Indexed by Term](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Indexed-by-terms...)
+### [Indexed by Term](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Indexed-by-term...)
 
 ## [License](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki#lisence)
