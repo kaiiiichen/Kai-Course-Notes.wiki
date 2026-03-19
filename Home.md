@@ -14,7 +14,7 @@ You can be directed to resources using index by ...
 
 ### [Term](https://github.com/kaiiiichen/SUSTech-Kai-Notes/wiki/Indexed-by-terms...)
 
-## Lisence
+## Lisense
 
 Without specific clarification, all resources within this repository are protected under the [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
