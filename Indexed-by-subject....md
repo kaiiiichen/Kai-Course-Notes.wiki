@@ -35,6 +35,10 @@
 * [COMPSCI 61BL Data Structures and Programming Methodology](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/UC%20Berkeley/COMPSCI%2061BL%20Data%20Structures%20and%20Programming%20Methodology) — [Notes on Notion](https://kai-course-notes.notion.site/39ba3294e48781feb9afc1a24da04148)
 * [COMPSCI 188 Introduction to Artificial Intelligence](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/UC%20Berkeley/COMPSCI%20188%20Introduction%20to%20Artificial%20Intelligence) — [Notes on Notion](https://kai-course-notes.notion.site/39ba3294e4878136b840deb58af630a6)
 
+## University of Oxford
+
+* [Deep Unsupervised Learning](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/Oxford/Deep%20Unsupervised%20Learning) (LMH Summer School 2025) — [showcase](https://kaichen.dev/projects/oxford-dul-2025)
+
 ## Other
 
 * [YMSC Introduction to Data Assimilation](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/YMSC/Introduction%20to%20Data%20Assimilation) (Tsinghua YMSC)

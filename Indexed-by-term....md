@@ -21,6 +21,10 @@
 * [MA234 Introduction to Big Data Analysis](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA234%20Introduction%20to%20Big%20Data%20Analysis)
 * [MA340 Fourier Analysis Seminar](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA340%20Fourier%20Analysis%20Seminar)
 
+## Summer 2025 (University of Oxford)
+
+* [Deep Unsupervised Learning](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/Oxford/Deep%20Unsupervised%20Learning) (LMH Summer School) — [showcase](https://kaichen.dev/projects/oxford-dul-2025)
+
 ## Fall 2025
 
 * [CS217 Data Structures and Algorithm Analysis (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/CS217%20Data%20Structures%20and%20Algorithm%20Analysis%20%28H%29)
