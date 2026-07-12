@@ -10,6 +10,8 @@
 * [MA215 Probability Theory](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA215%20Probability%20Theory)
 * [MA217 Mathematical Experiments](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA217%20Mathematical%20Experiments)
 * [MA219 Abstract Algebra (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA219%20Abstract%20Algebra%20%28H%29)
+
+* [MA231 Mathematical Analysis III (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA231%20Mathematical%20Analysis%20III%20%28H%29)
 * [STA203 Foundation of Probability Theory](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/STA203%20Foundation%20of%20Probability%20Theory)
 
 ## Spring 2025
@@ -46,4 +48,3 @@
 * [COMPSCI 61BL Data Structures and Programming Methodology](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/UC%20Berkeley/COMPSCI%2061BL%20Data%20Structures%20and%20Programming%20Methodology) — [Notes on Notion](https://kai-course-notes.notion.site/39ba3294e48781feb9afc1a24da04148)
 * [COMPSCI 188 Introduction to Artificial Intelligence](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/UC%20Berkeley/COMPSCI%20188%20Introduction%20to%20Artificial%20Intelligence) — [Notes on Notion](https://kai-course-notes.notion.site/39ba3294e4878136b840deb58af630a6)
 
-* [MA231 Mathematical Analysis III (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA231%20Mathematical%20Analysis%20III%20%28H%29) — term to be confirmed
