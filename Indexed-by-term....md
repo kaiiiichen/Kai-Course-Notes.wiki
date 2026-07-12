@@ -1,59 +1,42 @@
-## Fall 2023
-
-_Still under construction..._
+# Indexed by Term
 
 ## Spring 2024
 
-* [CS108 Introduction to Mathematical Logic (H)](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/CS108%20Introduction%20to%20Mathematical%20Logic%20(H))
-
-_Remark: Others still under construction..._
+* [CS108 Introduction to Mathematical Logic (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/CS108%20Introduction%20to%20Mathematical%20Logic%20%28H%29)
 
 ## Fall 2024
 
-* [CS109 Introduction to Computer Programming](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/CS109%20Introduction%20to%20Computer%20Programming)
-
-* [MA215 Probability Theory](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MA215%20Probability%20Theory)
-
-* [MA217 Mathematical Experiments](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MA217%20Mathematical%20Experiments)
-
-* [MA219 Abstract Algebra (H)](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MA219%20Abstract%20Algebra%20(H))
-
-* [STA203 Foudation of Probability Theory](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/STA203%20Foudation%20of%20Probability%20Theory)
-
-_Remark: Others still under construction..._
+* [CS109 Introduction to Computer Programming](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/CS109%20Introduction%20to%20Computer%20Programming)
+* [MA215 Probability Theory](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA215%20Probability%20Theory)
+* [MA217 Mathematical Experiments](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA217%20Mathematical%20Experiments)
+* [MA219 Abstract Algebra (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA219%20Abstract%20Algebra%20%28H%29)
+* [STA203 Foundation of Probability Theory](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/STA203%20Foundation%20of%20Probability%20Theory)
 
 ## Spring 2025
 
-* [CS201 Discrete Mathematics](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/CS201%20Discrete%20Mathematics)
-
-* [MA204 Mathematical Statistics](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MA204%20Mathematical%20Statistics)
-
-* [MA230 Ordinary Differential Equations A (H)](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MA230%20Ordinary%20Differential%20Equations%20A%20(H))
-
-* [MA232 Complex Analysis (H)](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MA232%20Complex%20Analysis%20(H))
-
-* [MA234 Introduction to Big Data Analysis](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MA234%20Introduction%20to%20Big%20Data%20Analysis)
-
-* [MA340 Fourier Analysis Seminar](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MA340%20Fourier%20Analysis%20Seminar)
-
-* [SZU 2024004 Economics of Social Issues](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/SZU%202024004%20Economics%20of%20Social%20Issues)
+* [CS201 Discrete Mathematics](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/CS201%20Discrete%20Mathematics)
+* [MA204 Mathematical Statistics](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA204%20Mathematical%20Statistics)
+* [MA230 Ordinary Differential Equations A (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA230%20Ordinary%20Differential%20Equations%20A%20%28H%29)
+* [MA232 Complex Analysis (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA232%20Complex%20Analysis%20%28H%29)
+* [MA234 Introduction to Big Data Analysis](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA234%20Introduction%20to%20Big%20Data%20Analysis)
+* [MA340 Fourier Analysis Seminar](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA340%20Fourier%20Analysis%20Seminar)
 
 ## Fall 2025
 
-* [CH105 Chemistry the Central Science](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/CH105%20Chemistry%20the%20Central%20Science)
+* [CS217 Data Structures and Algorithm Analysis (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/CS217%20Data%20Structures%20and%20Algorithm%20Analysis%20%28H%29)
+* [MA305 Numerical Analysis](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA305%20Numerical%20Analysis)
+* [MA336 Partial Differential Equations (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA336%20Partial%20Differential%20Equations%20%28H%29)
+* [MA337 Real Analysis (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA337%20Real%20Analysis%20%28H%29)
+* [MAT7092 Stochastic Processes](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MAT7092%20Stochastic%20Processes)
 
-* [CS217 Data Structures and Algorithm Analysis (H)](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/CS217%20Data%20Structures%20and%20Algorithm%20Analysis%20(H))
+## Fall 2025 (Other)
 
-* [HITSZ AACR1018 Fundamentals of Music Theory](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/HITSZ%20AACR1018%20Fundamentals%20of%20Music%20Theory)
+* [YMSC Introduction to Data Assimilation](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/YMSC/Introduction%20to%20Data%20Assimilation) (Tsinghua YMSC)
 
-* [MA305 Numerical Analysis](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MA305%20Numerical%20Analysis)
+## UC Berkeley (2026 – )
 
-* [MA336 Partial Differential Equations (H)](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MA336%20Partial%20Differential%20Equations%20(H))
+* [COMPSCI 61A The Structure and Interpretation of Computer Programs](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/UC%20Berkeley/COMPSCI%2061A%20The%20Structure%20and%20Interpretation%20of%20Computer%20Programs) — [Notes on Notion](https://kai-course-notes.notion.site/39ba3294e487812487accc12c4652e74)
+* [COMPSCI 61BL Data Structures and Programming Methodology](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/UC%20Berkeley/COMPSCI%2061BL%20Data%20Structures%20and%20Programming%20Methodology) — [Notes on Notion](https://kai-course-notes.notion.site/39ba3294e48781feb9afc1a24da04148)
+* [COMPSCI 188 Introduction to Artificial Intelligence](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/UC%20Berkeley/COMPSCI%20188%20Introduction%20to%20Artificial%20Intelligence) — [Notes on Notion](https://kai-course-notes.notion.site/39ba3294e4878136b840deb58af630a6)
 
-* [MA337 Real Analysis (H)](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MA337%20Real%20Analysis%20(H))
-
-* [MAT7092 Stochastic Processes](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/MAT7092%20Stochastic%20Processes)
-
-* [YMSC Introduction to Data Assimilation](https://github.com/kaiiiichen/SUSTech-Kai-Notes/tree/main/YMSC%20Introduction%20to%20Data%20Assimilation)
-
-_Remark: Still under construction..._
+* [MA231 Mathematical Analysis III (H)](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/SUSTech/MA231%20Mathematical%20Analysis%20III%20%28H%29) — term to be confirmed
