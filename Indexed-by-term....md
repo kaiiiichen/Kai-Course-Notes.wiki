@@ -33,9 +33,12 @@
 
 * [YMSC Introduction to Data Assimilation](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/YMSC/Introduction%20to%20Data%20Assimilation) (Tsinghua YMSC)
 
-## UC Berkeley (2026 – )
+## Spring 2026 (UC Berkeley)
 
 * [COMPSCI 61A The Structure and Interpretation of Computer Programs](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/UC%20Berkeley/COMPSCI%2061A%20The%20Structure%20and%20Interpretation%20of%20Computer%20Programs) — [Notes on Notion](https://kai-course-notes.notion.site/39ba3294e487812487accc12c4652e74)
+
+## Summer 2026 (UC Berkeley)
+
 * [COMPSCI 61BL Data Structures and Programming Methodology](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/UC%20Berkeley/COMPSCI%2061BL%20Data%20Structures%20and%20Programming%20Methodology) — [Notes on Notion](https://kai-course-notes.notion.site/39ba3294e48781feb9afc1a24da04148)
 * [COMPSCI 188 Introduction to Artificial Intelligence](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/UC%20Berkeley/COMPSCI%20188%20Introduction%20to%20Artificial%20Intelligence) — [Notes on Notion](https://kai-course-notes.notion.site/39ba3294e4878136b840deb58af630a6)
 
