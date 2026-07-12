@@ -8,6 +8,8 @@
 
 ### [Indexed by Term](https://github.com/kaiiiichen/Kai-Course-Notes/wiki/Indexed-by-term...)
 
+## [Landing Page](https://kai-course-notes.kaichen.dev)
+
 ## [Notion Branch](https://kai-course-notes.notion.site/main)
 
 ## [License](https://github.com/kaiiiichen/Kai-Course-Notes/wiki#license)
