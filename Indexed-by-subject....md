@@ -37,7 +37,7 @@
 
 ## University of Oxford
 
-* [Deep Unsupervised Learning](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/Oxford/Deep%20Unsupervised%20Learning) (LMH Summer School 2025) — [showcase](https://kaichen.dev/projects/oxford-dul-2025)
+* [Deep Unsupervised Learning](https://github.com/kaiiiichen/Kai-Course-Notes/tree/main/Oxford/Deep%20Unsupervised%20Learning) — [showcase](https://kaichen.dev/projects/oxford-dul-2025)
 
 ## Other
 
