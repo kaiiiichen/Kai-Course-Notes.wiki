@@ -10,6 +10,8 @@
 
 ## [Landing Page](https://kai-course-notes.kaichen.dev)
 
+## [Downloads](https://github.com/kaiiiichen/Kai-Course-Notes/releases/tag/downloads)
+
 ## [Notion Branch](https://kai-course-notes.notion.site/main)
 
 ## [License](https://github.com/kaiiiichen/Kai-Course-Notes/wiki#license)
